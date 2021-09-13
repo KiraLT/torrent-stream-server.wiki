@@ -1,11 +1,11 @@
 # Features
 
 * Create stream from magnet or torrent file - [preview](images/home.png)
-* Choose which file to stream - [preview](https://github.com/KiraLT/torrent-stream-server/raw/master/docs/images/files.png)
-* Stream video files - [preview](https://github.com/KiraLT/torrent-stream-server/raw/master/docs/images/play.png)
-* Search & stream torrents - [preview](https://github.com/KiraLT/torrent-stream-server/raw/master/docs/images/browse.png)
-* Playlist support (m3u), open with external player - [preview](https://github.com/KiraLT/torrent-stream-server/raw/master/docs/images/playlist.png)
-* Monitor activity - [preview](https://github.com/KiraLT/torrent-stream-server/raw/master/docs/images/dashboard.png)
+* Choose which file to stream - [preview](images/files.png)
+* Stream video files - [preview](images/play.png)
+* Search & stream torrents - [preview](images/browse.png)
+* Playlist support (m3u), open with external player - [preview](images/playlist.png)
+* Monitor activity - [preview](images/dashboard.png)
 
 # Setup
 
@@ -20,12 +20,12 @@
 * `torrent-stream-server serve`
 * Go to http://127.0.0.1:3000
 
-[Read more](./setup#npm-package)
+[Read more](setup#npm-package)
   
 ## Other options
 
-* [VPS](./setup#vps)
-* [Docker](./setup#docker)
-* [Kubernetes](./setup#kubernetes)
-* See [all options](./setup)
+* [VPS](setup#vps)
+* [Docker](setup#docker)
+* [Kubernetes](setup#kubernetes)
+* See [all options](setup)
 
