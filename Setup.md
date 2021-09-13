@@ -137,4 +137,4 @@ Cheapest way to host something is using VPS (Virtual private server). Check [The
 
 The easiest way to connect a custom domain and SSL is using [Cloudflare DNS](https://www.cloudflare.com/dns/). Forward your custom DNS to Cloudflare, then add an `A` record with your server's IP address. Cloudflare will automatically proxy all requests with that domain and free SSL certificate.
 
-![cloudflare](../images/cloudflare.png?raw=true)
+![cloudflare](images/cloudflare.png?raw=true)
