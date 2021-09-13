@@ -2,9 +2,9 @@
 
 ## UI & API protection
 
-![Authorization](./images/authorization.png)
+![Authorization](https://raw.githubusercontent.com/KiraLT/torrent-stream-server/master/docs/images/authorization.png)
 
-API can be protected by setting the API key in the [config](./configuration). You will be required to enter key each time you visit UI.
+API can be protected by setting the API key in the [config](./configuration). You will be required to enter a key each time you visit UI.
 
 When using API, you will also need to provide `Authorization` header:
 
