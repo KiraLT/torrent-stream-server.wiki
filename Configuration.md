@@ -4,7 +4,7 @@ You can pass JSON config file to any run command with `-c` option (e.g. `npm run
 
 All config parameters are optional, so you add only necessary parameters to your configurations.
 
-```javascript
+```jsonc
 {
     /**
      * Server host.
