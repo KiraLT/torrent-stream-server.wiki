@@ -1,6 +1,4 @@
-# Security
-
-## UI & API protection
+# UI & API protection
 
 ![Authorization](https://raw.githubusercontent.com/KiraLT/torrent-stream-server/master/docs/images/authorization.png)
 
@@ -12,7 +10,7 @@ When using API, you will also need to provide `Authorization` header:
 Authorization: Bearer <api key>
 ```
 
-## Steam API
+# Steam API
 
 When API key is provided, stream API is protected using [JSON Web Token](https://jwt.io/).
 
