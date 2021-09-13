@@ -1,6 +1,4 @@
-# Configuration
-
-## File
+# File
 
 You can pass JSON config file to any run command with `-c` option (e.g. `npm run start -c config.json`).
 
@@ -178,19 +176,19 @@ All config parameters are optional, so you add only necessary parameters to your
 }
 ```
 
-## ENV variables
+# ENV variables
 
 You can specify any parameter from config by passing ENV variable with `config` prefix (separate different levels with `__`).
 
 You can also pass JSON values for these ENV variables. Keys are automatically converted to camelCase.
 
-### Examples:
+## Examples:
 
 * `CONFIG='{"port": 80}'` - overwrite port by passing JSON config
 * `CONFIG__PORT='80'` - overwrite port by providing exact parameter name.
 * `CONFIG__LOGGING__TRANSPORTS='[{"type": "loggly", "subdomain": "loggly-subdomain", "token": "my token"}]'`
 
-### Shortcuts:
+## Shortcuts:
 
 Some config parameters have ENV variable shortcuts:
 
