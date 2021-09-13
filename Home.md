@@ -1,5 +1,3 @@
-![Cover](https://github.com/KiraLT/torrent-stream-server/raw/master/docs/images/play-white.png)
-
 **Features:**
 
 * Create stream from magnet or torrent file - [preview](https://github.com/KiraLT/torrent-stream-server/raw/master/docs/images/home.png)
