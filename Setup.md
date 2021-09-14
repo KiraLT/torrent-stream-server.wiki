@@ -17,6 +17,7 @@ Deploy to [Okteto](https://okteto.com) with one click, works with free tier!
 # NPM package
 
 [![npm version](https://badge.fury.io/js/torrent-stream-server.svg)](https://www.npmjs.com/package/torrent-stream-server)
+[![npm downloads](https://img.shields.io/npm/dt/torrent-stream-server)](https://www.npmjs.com/package/torrent-stream-server)
 
 The npm module can be installed with npm or yarn on a local machine, depending on your preference.
 
