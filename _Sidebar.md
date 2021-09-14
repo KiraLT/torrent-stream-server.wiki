@@ -1,5 +1,5 @@
-* [Setup](./setup)
-* [Configuration](./configuration)
-* [Security](./security)
-* [API](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/KiraLT/torrent-stream-server/master/openapi.yaml)
-* [Development](./development)
+* [[Setup]]
+* [[Configuration]]
+* [[Security]]
+* [[API]]
+* [[Development]]
