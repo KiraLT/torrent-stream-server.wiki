@@ -53,6 +53,7 @@ npx torrent-stream-server serve
 # From source
 
 [![CodeQL](https://github.com/KiraLT/torrent-stream-server/workflows/CodeQL/badge.svg?branch=master)](https://github.com/KiraLT/torrent-stream-server)
+[![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
 
 ```shell
 git clone https://github.com/KiraLT/torrent-stream-server.git
