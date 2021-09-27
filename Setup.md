@@ -20,6 +20,8 @@ Deploy to [Okteto](https://okteto.com) with one click, works with free tier!
 
 Deploy to [Deta](https://deta.sh) with one click, works with free tier!
 
+> Not supported at the moment
+
 # NPM package
 
 [![npm version](https://badge.fury.io/js/torrent-stream-server.svg)](https://www.npmjs.com/package/torrent-stream-server)
