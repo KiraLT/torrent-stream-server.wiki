@@ -29,7 +29,7 @@ You can also add `apiKey` to [configuration file](configuration#file):
 }
 ```
 
-> To use the config file you will need to pass JSON config file to any run command with -c option (e.g. npm run start -c config.json).
+> To use the config file you will need to pass JSON config file to any run command with `-c` option (e.g. `npm run start -c config.json`).
 
 # Steam API
 
