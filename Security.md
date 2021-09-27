@@ -9,6 +9,27 @@ When using API, you will also need to provide `Authorization` header:
 ```js
 Authorization: Bearer <api key>
 ```
+ 
+## Env variable
+
+The easiest way to set API key is via [ENV variable](configuration#env-variables):
+
+```python
+API_KEY="my password"
+```
+## Configuration file
+
+You can also add `apiKey` to [configuration file](configuration#file):
+
+```json
+{
+    "security": {
+        "apiKey": "my password",
+    }
+}
+```
+
+> To use the config file you will need to pass JSON config file to any run command with -c option (e.g. npm run start -c config.json).
 
 # Steam API
 
