@@ -14,14 +14,6 @@ Deploy to Heroku with one click, works with free tier!
 
 Deploy to [Okteto](https://okteto.com) with one click, works with free tier!
 
-# Deta
-
-[![Deploy](https://button.deta.dev/1/svg)](https://go.deta.dev/deploy?repo=https://github.com/KiraLT/torrent-stream-server)
-
-Deploy to [Deta](https://deta.sh) with one click, works with free tier!
-
-> Not supported at the moment
-
 # NPM package
 
 [![npm version](https://badge.fury.io/js/torrent-stream-server.svg)](https://www.npmjs.com/package/torrent-stream-server)
