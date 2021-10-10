@@ -4,7 +4,7 @@
 
 API can be protected by setting the API key in the [config](configuration). You will be required to enter a key each time you visit UI.
 
-When using API, you will also need to provide `Authorization` header:
+When using [[API]], you will also need to provide `Authorization` header:
 
 ```js
 Authorization: Bearer <api key>
