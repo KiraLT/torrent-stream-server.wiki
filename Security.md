@@ -24,7 +24,7 @@ You can also add `apiKey` to [configuration file](configuration#file):
 ```json
 {
     "security": {
-        "apiKey": "my password",
+        "apiKey": "my password"
     }
 }
 ```
@@ -42,6 +42,7 @@ _Example usage:_
 ```js
 import { sign } from 'jsonwebtoken'
 
+const key = 'my secure API key'
 const url = `/stream/${encodeURIComponent(
     sign(
         {
