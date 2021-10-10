@@ -182,18 +182,18 @@ You can specify any parameter from config by passing ENV variable with `config` 
 
 You can also pass JSON values for these ENV variables. Keys are automatically converted to camelCase.
 
-## Examples:
+## Examples
 
 * `CONFIG='{"port": 80}'` - overwrite port by passing JSON config
-* `CONFIG__PORT='80'` - overwrite port by providing exact parameter name.
-* `CONFIG__LOGGING__TRANSPORTS='[{"type": "loggly", "subdomain": "loggly-subdomain", "token": "my token"}]'`
+* `CONFIG__PORT='80'` - overwrite port by providing exact parameter
+* `CONFIG__LOGGING__TRANSPORTS='[{"type": "loggly", "subdomain": "loggly-subdomain", "token": "my token"}]'` - add loggly logging
 
-## Shortcuts:
+## Shortcuts
 
 Some config parameters have ENV variable shortcuts:
 
-* `HOST` - set config `host` parameter.
-* `PORT` - set config `port` parameter.
-* `API_KEY` - set config `security.apiKey` parameter.
-* `NODE_ENV` - set config `environment` parameter.
-* `TRUST_PROXY` - set config `trustProxy` parameter.
+* `HOST` - same as `CONFIG__HOST`
+* `PORT` - same as `CONFIG__PORT`
+* `API_KEY` - same as `CONFIG__SECURITY__API_KEY`
+* `NODE_ENV` - same as `CONFIG__ENVIRONMENT`
+* `TRUST_PROXY` - same as `CONFIG__TRUST_PROXY`
