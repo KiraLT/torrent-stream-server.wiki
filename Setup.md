@@ -65,6 +65,8 @@ npm run start
 
 Go to http://127.0.0.1:3000
 
+> Check [Contribution](https://github.com/KiraLT/torrent-stream-server/blob/master/CONTRIBUTING.md) guide for details on how to work with the source.
+
 # Docker
 
 [![Docker](https://github.com/KiraLT/torrent-stream-server/workflows/Docker/badge.svg?branch=master)](https://github.com/users/KiraLT/packages/container/package/torrent-stream-server)
