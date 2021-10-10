@@ -71,7 +71,7 @@ Go to http://127.0.0.1:3000
 
 [![Docker](https://github.com/KiraLT/torrent-stream-server/workflows/Docker/badge.svg?branch=master)](https://github.com/users/KiraLT/packages/container/package/torrent-stream-server)
 
-This will start a new instance with latest version listening on `3000` port (see [all versions](https://github.com/users/KiraLT/packages/container/torrent-stream-server/versions)). 
+This will start a new instance with the latest version listening on `3000` port (see [all versions](https://github.com/users/KiraLT/packages/container/torrent-stream-server/versions)). 
 
 ```shell
 docker run -d --name torrent-stream-server ghcr.io/kiralt/torrent-stream-server:latest
@@ -121,12 +121,20 @@ helm3 upgrade --set env.API_KEY="my key" --install torrent-stream-server torrent
 
 # VPS
 
-Cheapest way to host something is using VPS (Virtual private server). Check [The safest countries to download torrents](https://www.downloadprivacy.com/safest-countries-to-download-torrents).
+The cheapest way to host something is using VPS (Virtual private server). Check [The safest countries to download torrents](https://www.downloadprivacy.com/safest-countries-to-download-torrents).
+
+## Providers
+
+A list of some cheap VPS providers:
+
+* [OVH](https://www.ovhcloud.com/en/vps/)
+* [Hostinger](https://www.hostinger.com/vps-hosting)
+* [Dedikuoti](https://www.dedikuoti.lt/#con)
 
 ## Setup
 
-1. When buying VPS choose latest ubuntu OS
-2. Connect to server via SSH (use [PuTTY](https://www.putty.org/) on Windows).
+1. When buying VPS choose the latest Ubuntu OS
+2. Connect to the server via SSH (use [PuTTY](https://www.putty.org/) on Windows).
 3. Fetch latest packages info: `sudo apt update`
 4. Update all packages: `sudo apt upgrade`
 5. Add NodeJS package: `curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
@@ -135,10 +143,10 @@ Cheapest way to host something is using VPS (Virtual private server). Check [The
 8. Install Torrent Stream Server: `sudo npm install torrent-stream-server -g`
 9. Start Torrent Stream Server on port 80 with process manager: `sudo PORT=80 pm2 --update-env start torrent-stream-server -- serve`
 
-> Go to http://127.0.0.1 (replace `127.0.0.1` with your server IP). If you get unsafe warning - check how to [bypass it on chrome](https://www.technipages.com/google-chrome-bypass-your-connection-is-not-private-message).
+> Go to http://127.0.0.1 (replace `127.0.0.1` with your server IP). If you get an unsafe warning - check how to [bypass it on chrome](https://www.technipages.com/google-chrome-bypass-your-connection-is-not-private-message).
 
 ## SSL & custom domain
 
-The easiest way to connect a custom domain and SSL is using [Cloudflare DNS](https://www.cloudflare.com/dns/). Forward your custom DNS to Cloudflare, then add an `A` record with your server's IP address. Cloudflare will automatically proxy all requests with that domain and free SSL certificate.
+The easiest way to connect a custom domain and SSL is using [Cloudflare DNS](https://www.cloudflare.com/dns/). Forward your custom DNS to Cloudflare, then add an `A` record with your server's IP address. Cloudflare will automatically proxy all requests with that domain and a free SSL certificate.
 
 ![cloudflare](images/cloudflare.png)
