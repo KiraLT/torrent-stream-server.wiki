@@ -61,7 +61,13 @@ All config parameters are optional, so you add only necessary parameters to your
          *
          * Default:  `info`
          */
-        "level": "info"
+        "level": "info",
+        /**
+         * How many latest logs should be stored and retrieved by API or shown in the dashboard.
+         *
+         * Default: `100`
+         */
+        storeLimit: 100
     },
     /**
      * Torrent client settings
