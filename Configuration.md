@@ -174,7 +174,7 @@ All config parameters are optional, so you add only necessary parameters to your
     }),
     },
     /**
-     * Get ip from `X-Forwarded-*` header.
+     * Get IP from `X-Forwarded-*` header.
      *
      * Default:  true if inside App Engine or Heroku else false
      */
@@ -184,7 +184,7 @@ All config parameters are optional, so you add only necessary parameters to your
 
 # ENV variables
 
-You can specify any parameter from config by passing ENV variable with `config` prefix (separate different levels with `__`).
+Config uses [common-stuff/convertToNested](https://kiralt.github.io/common-stuff/modules.html#convertToNested) parser, so you can specify any parameter from config by passing the ENV variable with `config` prefix (separate different levels with `__`).
 
 You can also pass JSON values for these ENV variables. Keys are automatically converted to camelCase.
 
@@ -198,8 +198,10 @@ You can also pass JSON values for these ENV variables. Keys are automatically co
 
 Some config parameters have ENV variable shortcuts:
 
-* `HOST` - same as `CONFIG__HOST`
-* `PORT` - same as `CONFIG__PORT`
-* `API_KEY` - same as `CONFIG__SECURITY__API_KEY`
-* `NODE_ENV` - same as `CONFIG__ENVIRONMENT`
-* `TRUST_PROXY` - same as `CONFIG__TRUST_PROXY`
+| Env Variable  | Shortcut to                |
+| ------------- | -------------------------- |
+| `HOST`        |`CONFIG__HOST`              |
+| `PORT`        |`CONFIG__PORT`              |
+| `API_KEY`     |`CONFIG__SECURITY__API_KEY` |
+| `NODE_ENV`    |`CONFIG__ENVIRONMENT`       |
+| `TRUST_PROXY` |`CONFIG__TRUST_PROXY`       |
